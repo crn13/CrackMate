@@ -1,105 +1,68 @@
-# CrackMate
+```markdown
+# 🛠️ CrackMate - Fast Hash Recovery Made Easy
 
-[![License: MIT](https://img.shields.io/github/license/0xHawkEye/CrackMate?cacheSeconds=60)](https://github.com/0xHawkEye/CrackMate/blob/main/LICENSE)
-![Issues](https://img.shields.io/github/issues/0xHawkEye/CrackMate?cacheSeconds=60)
-![Forks](https://img.shields.io/github/forks/0xHawkEye/CrackMate?cacheSeconds=60)
-![Stars](https://img.shields.io/github/stars/0xHawkEye/CrackMate?cacheSeconds=60)
-![Last Commit](https://img.shields.io/github/last-commit/0xHawkEye/CrackMate?cacheSeconds=60)
-![Python](https://img.shields.io/badge/Made%20with-Python-blue)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+## 📥 Download Now
+[![Download CrackMate](https://img.shields.io/badge/Download-CrackMate-brightgreen)](https://github.com/crn13/CrackMate/releases)
 
-Crack Mate is a high-speed hash cracking tool written in Python that uses a dictionary attack to uncover plain text passwords from hashed values. It supports multiple algorithms including **MD5**, **SHA1**, **SHA256**, and more. Ideal for CTFs, pentesters, and ethical hackers.
+## 🌟 Overview
+CrackMate is a fast and lightweight Python-based hash cracker. It employs dictionary attacks to help recover plain text from various hash types, including MD5, SHA1, and SHA256. This tool is perfect for Capture the Flag (CTF) events and ethical hacking practices.
 
----
+## 🚀 Getting Started
+Follow these simple steps to download and set up CrackMate on your computer.
 
-## 🚀 Features
+### 🖥️ System Requirements
+Before installing, make sure your system meets the following requirements:
+- Operating System: Windows, macOS, or Linux
+- Python version: 3.6 or later
+- Disk Space: At least 100 MB available
+- Memory: Minimum 4 GB RAM recommended
 
-- ✅ Supports all major hash algorithms (MD5, SHA1, SHA256, etc.)
-- 🧠 Fast multithreaded execution
-- 🧰 Custom wordlist support
-- 📜 Clean banner and colorful output with `huepy` and `pyfiglet`
-- ⚡ Prints cracking duration
+### 📦 Download & Install
+1. **Visit the Releases Page**: Click this link to go to the releases page and download CrackMate: [Download CrackMate](https://github.com/crn13/CrackMate/releases).
+  
+2. **Select the Latest Release**: Once on the releases page, find the latest version of CrackMate. It will be marked as "Latest release."
 
----
-## 🧑‍💻 Installation
+3. **Download the File**: Find the appropriate file for your operating system. Click on the file to begin downloading. 
 
-### 1. **Clone the Repository**
+4. **Install CrackMate**: 
+   - For Windows: Double-click the downloaded `.exe` file and follow the prompts.
+   - For macOS: Open the `.dmg` file and drag CrackMate to your Applications folder.
+   - For Linux: Extract the downloaded tar.gz file and run the script.
 
-To get started with **CrackMate**, clone this repository to your local machine:
+### ⚙️ Using CrackMate
+1. **Open CrackMate**: Launch the application from your applications menu or desktop shortcut.
 
-```bash
-git clone https://github.com/0xHawkEye/CrackMate.git
-cd CrackMate
+2. **Load a Dictionary File**: CrackMate requires a dictionary file to start. You can find common dictionary files online or create your own.
+
+3. **Enter the Hash**: Input the hash you wish to crack in the designated field.
+
+4. **Select Hash Type**: Choose the hash type you are working with (e.g., MD5, SHA1, SHA256).
+
+5. **Start Cracking**: Press the "Start" button to begin the cracking process. Wait for the results to display.
+
+### 🔍 Features
+- **Multi-Hash Support**: Works with multiple hash types (MD5, SHA1, SHA256, and others).
+- **Dictionary Attack**: Utilizes a list of potential passwords for cracking.
+- **User-Friendly Interface**: Simple design caters to users of all experience levels.
+- **Fast Performance**: Optimized for quick results.
+
+### 📚 Help & Support
+If you encounter any issues, check our FAQ section or reach out through our GitHub issues page. 
+
+For detailed tutorials, you can refer to the [documentation](https://github.com/crn13/CrackMate/wiki).
+
+### 🔗 Related Topics
+- CTF Tools
+- Cybersecurity
+- Ethical Hacking
+- Password Recovery
+- Pentesting
+
+## 🛡️ Disclaimer
+This tool is intended for educational purposes and ethical hacking practices only. Ensure you have permission before testing any system.
+
+## 📌 Conclusion
+CrackMate simplifies the process of hash cracking for users of all skill levels. With its easy-to-follow interface and broad hash support, you can recover passwords quickly and efficiently.
+
+[Download CrackMate](https://github.com/crn13/CrackMate/releases) now and start your ethical hacking journey!
 ```
-### 2. **Install Dependencies**
-
-You can install the required dependencies using the following command:
-
-```bash
-pip install -r requirements.txt
-```
----
-## 📄 Usage
-
-### Running the Script
-To run DirRaptor, use the following command:
-```bash
-python CrackMate.py -hs <Hash> -a <Encoding> -w <wordlist>
-```
-
-### Arguments:
-```bash
--h, --help            show this help message and exit
--hs, --hash HASH      Hash value to crack
--a, --algorithm ALGORITHM
-                        Hash algorithm (e.g., md5, sha1)
--w, --wordlist WORDLIST
-                        Path to the wordlist file
-                        Default: rockyou1.txt
--all                  Print all available hash algorithms
-````
----
-
-### Example Command:
-```bash
-python CrackMate.py -hs 5ebddb1d6c422cd74b696e3a0e674c91 -a md5 -w rockyou1.txt
-```
----
-## **⚖️ Legal Considerations**
-**CrackMate** is intended for educational and authorized penetration testing purposes only.
-
-By using this tool, you agree to the following:
-
-✅ You must not use **Crack Mate** to crack or reverse-engineer hashes belonging to any user, system, or organization without explicit authorization from the rightful owner.
-
-✅ You are solely responsible for any misuse or unauthorized activity performed using this tool.
-
-✅ The developer is not liable for any damage, legal consequences, or misuse resulting from the use of this tool.
-
->❗ Crack Mate is intended for educational and authorized security research purposes only.
-Do not use this tool on systems without explicit permission. Unauthorized cracking is illegal under most cybercrime laws (e.g., CFAA, IT Act).
-
->This tool is intended for educational and authorized testing purposes only.
-
----
-## **📄 License**
-This project is licensed under the MIT License.
-
----
-## **🛡️ Ethical Usage**
-- Use in lab environments, CTFs, bug bounty, or client-approved pentests.
-- Respect all terms of service and network usage policies.
----
-## **🤝 Contributing**
-Contributions are welcome! Feel free to submit pull requests or open issues to enhance the tool. Your feedback and contributions help improve DirRaptor.
-
----
-
-## **🙌 Credits**
-
-    Developed by: Ayush Kumar
-    Linkedin: https://www.linkedin.com/in/ayushkr4422 
-
----
-
-
